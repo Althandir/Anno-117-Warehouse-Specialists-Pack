@@ -1,71 +1,57 @@
 <ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <!-- Specialist WH-Capa-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Warehouse Worker</Text>
+      <LineId>1600000033</LineId> <!-- &lt;GUID&gt;1600000033&lt;/GUID&gt; -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Uses some extra hands to organize the goods here and there.&#xD;(Altdolphin-Warehouse-Pack)</Text>
+      <LineId>1600000034</LineId>
+    </Text>
 
-  <!-- Specialist WH-Capa-C -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Warehouse Worker</Text>
-          <LineId>1600000033</LineId> <!-- <GUID>1600000033</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Uses some extra hands to organize the goods here and there.&#xD;(Altdolphin-Warehouse-Pack)</Text>
-          <LineId>1600000034</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist WH-Capa-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Expericened Warehouse Worker</Text>
+      <LineId>1600000212</LineId> <!-- &lt;GUID&gt;1600000212&lt;/GUID&gt; -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>A living catalog for the warehouses.&#xD;(Altdolphin-Warehouse-Pack)</Text>
+      <LineId>1600000213</LineId>
+    </Text>
 
-  <!-- Specialist WH-Capa-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Expericened Warehouse Worker</Text>
-          <LineId>1600000212</LineId> <!-- <GUID>1600000212</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>A living catalog for the warehouses.&#xD;(Altdolphin-Warehouse-Pack)</Text>
-          <LineId>1600000213</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-  
-  <!-- Specialist WH-Capa-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Roudiccia Brigic, Aggressive Organizer</Text>
-          <LineId>1600000495</LineId> <!-- <GUID>1600000495</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>She gets quite aggressive at the slightest disturbance. No one has ever seen her calm.&#xD;(Altdolphin-Warehouse-Pack)</Text>
-          <LineId>1600000496</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-  
-  <!-- Specialist WH-Capa-L -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Custennin Commaros, Sleeping Logistics Genius</Text>
-          <LineId>1600000497</LineId> <!-- <GUID>1600000497</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>He’s a real genius when it comes to our warehouses, because he can find any item in his sleep. Unfortunately, he also loves to sleep way too much in reality...&#xD;(Altdolphin-Warehouse-Pack)</Text>
-          <LineId>1600000498</LineId> 
-      </Text>
-      <!-- Boosted Hint -->
-      <Text>
-          <Text>"My Sleep is required for cataloging." (100x Loungers in Island storage)</Text>
-          <LineId>1600000499</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist WH-Capa-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Roudiccia Brigic, Aggressive Organizer</Text>
+      <LineId>1600000495</LineId> <!-- &lt;GUID&gt;1600000495&lt;/GUID&gt; -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>She gets quite aggressive at the slightest disturbance. No one has ever seen her calm.&#xD;(Altdolphin-Warehouse-Pack)</Text>
+      <LineId>1600000496</LineId>
+    </Text>
+
+    <!-- Specialist WH-Capa-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Custennin Commaros, Sleeping Logistics Genius</Text>
+      <LineId>1600000497</LineId> <!-- &lt;GUID&gt;1600000497&lt;/GUID&gt; -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>He's a real genius when it comes to our warehouses, because he can find any item in his sleep. Unfortunately, he also loves to sleep way too much in reality...&#xD;(Altdolphin-Warehouse-Pack)</Text>
+      <LineId>1600000498</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>"My Sleep is required for cataloging." (100x Loungers in Island storage)</Text>
+      <LineId>1600000499</LineId>
+    </Text>
+
+  </ModOp>
 </ModOps>

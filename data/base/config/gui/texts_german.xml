@@ -1,72 +1,57 @@
 <ModOps>
+  <ModOp Add="/TextExport/Texts">
+    <!-- Specialist WH-Capa-C -->
+    <!-- Title -->
+    <Text>
+      <Text>Lagerarbeiter</Text>
+      <LineId>1600000033</LineId> <!-- <GUID>1600000033</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Nutzt ein paar zusätzliche Hände, um die Waren hier und da zu organisieren.&#xD;(Altdolphin-Warehouse-Pack)</Text>
+      <LineId>1600000034</LineId>
+    </Text>
 
-  <!-- Specialist WH-Capa-C -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Lagerarbeiter</Text>
-          <LineId>1600000033</LineId> <!-- <GUID>1600000033</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Nutzt ein paar zusätzliche Hände, um die Waren hier und da zu organisieren.&#xD;(Altdolphin-Warehouse-Pack)</Text>
-          <LineId>1600000034</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist WH-Capa-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Erfahrener Lagerarbeiter</Text>
+      <LineId>1600000212</LineId> <!-- <GUID>1600000212</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Ein lebender Katalog für das Warenlager.&#xD;(Altdolphin-Warehouse-Pack)</Text>
+      <LineId>1600000213</LineId>
+    </Text>
 
-  <!-- Specialist WH-Capa-R -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Erfahrener Lagerarbeiter</Text>
-          <LineId>1600000212</LineId> <!-- <GUID>1600000212</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Ein lebender Katalog für das Warenlager.&#xD;(Altdolphin-Warehouse-Pack)</Text>
-          <LineId>1600000213</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist WH-Capa-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Roudiccia Brigic, Aggressive Organisatorin</Text>
+      <LineId>1600000495</LineId> <!-- <GUID>1600000495</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Sie wird bei der kleinsten Unordnung ziemlich aggressiv. Niemand hat Sie bisher nicht erzürnt erlebt.&#xD;(Altdolphin-Warehouse-Pack)</Text>
+      <LineId>1600000496</LineId>
+    </Text>
 
-  <!-- Specialist WH-Capa-E -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Roudiccia Brigic, Aggressive Organisatorin</Text>
-          <LineId>1600000495</LineId> <!-- <GUID>1600000495</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Sie wird bei der kleinsten Unordnung ziemlich aggressiv. Niemand hat Sie bisher nicht erzürnt erlebt.&#xD;(Altdolphin-Warehouse-Pack)</Text>
-          <LineId>1600000496</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
-  
-  <!-- Specialist WH-Capa-L -->
-  <Group>
-    <ModOp Add="/TextExport/Texts">
-      <!-- Title -->
-      <Text>
-          <Text>Custennin Commaros, Schlafendes Logistikgenie</Text>
-          <LineId>1600000497</LineId> <!-- <GUID>1600000497</GUID> -->
-      </Text>
-      <!-- Description -->
-      <Text>
-          <Text>Custennin ist ein wahres Genie, was unsere Lager angeht, denn Schlaf findet er jede Ware. Leider schäft er auch in der Realität zu gerne...&#xD;(Altdolphin-Warehouse-Pack)</Text>
-          <LineId>1600000498</LineId> 
-      </Text>
-      <!-- Boosted Hint -->
-      <Text>
-          <Text>"Mein Schlaf dient zur Katalogisierung." (100 Liegen im Insellager)</Text>
-          <LineId>1600000499</LineId> 
-      </Text>
-    </ModOp>
-  </Group>
+    <!-- Specialist WH-Capa-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Custennin Commaros, Schlafendes Logistikgenie</Text>
+      <LineId>1600000497</LineId> <!-- <GUID>1600000497</GUID> -->
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Custennin ist ein wahres Genie, was unsere Lager angeht, denn Schlaf findet er jede Ware. Leider schäft er auch in der Realität zu gerne...&#xD;(Altdolphin-Warehouse-Pack)</Text>
+      <LineId>1600000498</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>"Mein Schlaf dient zur Katalogisierung." (100 Liegen im Insellager)</Text>
+      <LineId>1600000499</LineId>
+    </Text>
 
+  </ModOp>
 </ModOps>
