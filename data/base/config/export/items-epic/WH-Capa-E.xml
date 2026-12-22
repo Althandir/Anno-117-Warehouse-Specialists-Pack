@@ -69,16 +69,16 @@
                 </Buff>
                 <MaintenanceUpgrade>
                   <MaintenanceFactorUpgrade>
-                    <Value>-35</Value>
+                    <Value>-25</Value>
                     <Percental>1</Percental>
                   </MaintenanceFactorUpgrade>
                   <WorkforceMaintenanceFactorUpgrade>
-                    <Value>-35</Value>
+                    <Value>-25</Value>
                     <Percental>1</Percental>
                   </WorkforceMaintenanceFactorUpgrade>
                 </MaintenanceUpgrade>
                 <WarehouseUpgrade>
-                  <StorageCapacityModifier>35</StorageCapacityModifier>
+                  <StorageCapacityModifier>30</StorageCapacityModifier>
                   <AdditionalLoadingSpeedInPercent>50</AdditionalLoadingSpeedInPercent>
                 </WarehouseUpgrade>
             </Values>

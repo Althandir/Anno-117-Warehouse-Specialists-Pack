@@ -112,7 +112,7 @@
                   </WorkforceMaintenanceFactorUpgrade>
                 </MaintenanceUpgrade>
                 <WarehouseUpgrade>
-                  <StorageCapacityModifier>50</StorageCapacityModifier>
+                  <StorageCapacityModifier>40</StorageCapacityModifier>
                   <AdditionalLoadingSpeedInPercent>0</AdditionalLoadingSpeedInPercent>
                 </WarehouseUpgrade>
             </Values>
@@ -147,7 +147,7 @@
                   </WorkforceMaintenanceFactorUpgrade>
                 </MaintenanceUpgrade>
                 <WarehouseUpgrade>
-                  <StorageCapacityModifier>50</StorageCapacityModifier>
+                  <StorageCapacityModifier>40</StorageCapacityModifier>
                   <AdditionalLoadingSpeedInPercent>100</AdditionalLoadingSpeedInPercent>
                 </WarehouseUpgrade>
             </Values>
