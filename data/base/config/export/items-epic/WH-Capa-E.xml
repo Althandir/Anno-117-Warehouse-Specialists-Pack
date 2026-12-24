@@ -79,7 +79,6 @@
                 </MaintenanceUpgrade>
                 <WarehouseUpgrade>
                   <StorageCapacityModifier>30</StorageCapacityModifier>
-                  <AdditionalLoadingSpeedInPercent>50</AdditionalLoadingSpeedInPercent>
                 </WarehouseUpgrade>
             </Values>
         </Asset>
